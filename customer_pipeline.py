@@ -78,5 +78,4 @@ def process_customer_csv(input_path):
 
 
 # Main program
-if __name__ == '__main__':
-    process_customer_csv('customer.csv')
+process_customer_csv('../outside/file.csv')
