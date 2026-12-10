@@ -1,4 +1,3 @@
-
 import csv
 import json
 import re
@@ -6,7 +5,7 @@ import hashlib
 from pathlib import Path
 
 # Project directory
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path("D:/outside").resolve()
 
 # Output directory
 ROOT = BASE_DIR / 'customer_data'
@@ -78,4 +77,9 @@ def process_customer_csv(input_path):
 
 
 # Main program
-process_customer_csv('../outside/file.csv')
+process_customer_csv('file.csv')
+
+try:
+    process_customer_csv('../outside/file.csv')
+except ValueError as e:
+    print(f"Accès refusé : {e}")
